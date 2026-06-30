@@ -1,0 +1,23 @@
+# Compiled class files
+bin/
+*.class
+
+# Log files
+*.log
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# IDE specific files
+.idea/
+*.iml
+.vscode/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# MySQL connector (local path reference)
+# If you're using a local JAR, consider using a dependency manager instead
